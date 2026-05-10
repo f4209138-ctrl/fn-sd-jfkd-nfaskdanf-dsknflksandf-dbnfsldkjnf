@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mom's Royal Coupon</title>
+    <style>
+        /* CSS styles for an elegant, warm landing page */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #fdf6f5; 
+            color: #4a4a4a; 
+            margin: 0; 
+            padding: 0; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh; 
+            text-align: center; 
+        }
+        
+        .container { 
+            background: white; 
+            padding: 50px 40px; 
+            border-radius: 20px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08); 
+            max-width: 650px; 
+            border: 3px dashed #d4af37;
+            position: relative;
+        }
+
+        .header-icon {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        h1 { 
+            color: #d4af37; 
+            font-size: 2.8em; 
+            margin-top: 0;
+            margin-bottom: 15px; 
+            letter-spacing: 1px;
+        }
+
+        p { 
+            font-size: 1.2em; 
+            line-height: 1.6; 
+            margin-bottom: 30px; 
+            color: #666;
+        }
+
+        .services { 
+            text-align: left; 
+            background: #fffbf2; 
+            padding: 25px 30px; 
+            border-radius: 12px; 
+            margin-bottom: 40px;
+            border: 1px solid #f2e6cf;
+        }
+
+        .services h3 {
+            color: #c49b2b;
+            margin-top: 0;
+            font-size: 1.4em;
+            border-bottom: 2px solid #f2e6cf;
+            padding-bottom: 10px;
+        }
+
+        .services ul { 
+            list-style-type: none; 
+            padding: 0; 
+            margin: 0;
+        }
+
+        .services li { 
+            padding: 12px 0; 
+            border-bottom: 1px solid #f2e6cf; 
+            font-size: 1.1em; 
+        }
+
+        .services li:last-child {
+            border-bottom: none;
+        }
+
+        .services li:before { 
+            content: '✨ '; 
+            color: #d4af37;
+        }
+
+        .btn { 
+            background-color: #d4af37; 
+            color: white; 
+            padding: 18px 40px; 
+            border: none; 
+            border-radius: 50px; 
+            font-size: 1.3em; 
+            font-weight: bold;
+            cursor: pointer; 
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+            transition: all 0.3s ease; 
+        }
+
+        .btn:hover { 
+            background-color: #c49b2b; 
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.6);
+        }
+
+        .btn:active {
+            transform: translateY(1px);
+        }
+        
+        .fine-print {
+            font-size: 0.8em;
+            color: #999;
+            margin-top: 25px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-icon">👑</div>
+        <h1>Mom's Royal Day Off</h1>
+        <p>This exclusive, one-of-a-kind digital coupon entitles you to <strong>one full day</strong> of zero responsibilities. Kick your feet up, because your personal servant is officially on the clock!</p>
+
+        <div class="services">
+            <h3>Your Royal Menu of Services:</h3>
+            <ul>
+                <li><strong>Unlimited Cafe Service:</strong> A perfectly brewed cup of chamomile tea or rich Nescafe flavored coffee, on demand.</li>
+                <li><strong>Complete Housework Takeover:</strong> All cooking, cleaning, laundry, and tidying handled flawlessly.</li>
+                <li><strong>Entertainment Control:</strong> Unquestioned authority over the TV remote and music choices for the entire day.</li>
+                <li><strong>Ultimate Relaxation:</strong> Absolutely zero guilt for napping, reading, or doing absolutely nothing.</li>
+            </ul>
+        </div>
+
+        <button class="btn" onclick="activateCoupon()">Redeem Coupon</button>
+        
+        <div class="fine-print">
+            * Valid for 24 hours from the moment of redemption. No blackout dates apply.
+        </div>
+    </div>
+
+    <script>
+        function activateCoupon() {
+            // A fun little alert sequence when she clicks the button
+            alert("✨ Coupon Successfully Activated! ✨");
+            alert("Your personal servant has been notified and is currently awaiting your first command.");
+        }
+    </script>
+</body>
+</html>
